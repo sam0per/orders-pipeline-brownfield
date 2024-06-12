@@ -1,0 +1,11 @@
+customer_id,email,country,signup_date
+C-101,alice@example.com,US,2023-04-10
+C-102,bob@example.com,US,2023-05-22
+C-103,carol@example.com,DE,2023-07-01
+C-104,dave@example.com,DE,2023-08-15
+C-105,eve@example.com,UK,2023-09-02
+C-106,frank@example.com,UK,2023-10-14
+C-107,grace@example.com,US,2023-11-20
+C-108,heidi@example.com,FR,2024-01-05
+C-109,ivan@example.com,US,2024-02-18
+C-110,judy@example.com,ES,2024-03-30

@@ -1,0 +1,23 @@
+# Canonical column schema for the orders pipeline.
+# Loaders should emit these columns; transforms project on them.
+orders:
+  - order_id: str
+  - customer_id: str
+  - product_id: str
+  - order_date: date
+  - quantity: int
+  - unit_price: float
+  - currency: str
+  - status: str
+
+customers:
+  - customer_id: str
+  - email: str
+  - country: str
+  - signup_date: date
+
+products:
+  - product_id: str
+  - name: str
+  - category: str
+  - cost: float
