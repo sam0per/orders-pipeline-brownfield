@@ -6,7 +6,7 @@ orders:
   - product_id: str
   - order_date: date
   - quantity: int
-  - unit_price: float
+  - price_cents: int       # standardized to integer cents (was unit_price float, see 2024-08)
   - currency: str
   - status: str
 
@@ -20,4 +20,4 @@ products:
   - product_id: str
   - name: str
   - category: str
-  - cost: float
+  - cost_cents: int

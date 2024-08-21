@@ -1,5 +1,5 @@
-product_id,name,category,cost
-P-A1,Widget Mini,widgets,8.50
-P-B2,Widget Pro,widgets,21.00
-P-C3,Sticker Pack,accessories,4.00
-P-D4,Gadget XL,gadgets,42.00
+product_id,name,category,cost_cents
+P-A1,Widget Mini,widgets,850
+P-B2,Widget Pro,widgets,2100
+P-C3,Sticker Pack,accessories,400
+P-D4,Gadget XL,gadgets,4200
