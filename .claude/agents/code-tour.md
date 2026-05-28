@@ -3,7 +3,6 @@ name: code-tour
 description: Use to produce a structured architectural tour of an unfamiliar codebase — module map, entry points, conventions detected, and notable inconsistencies. Read-only.
 tools: Read, Glob, Grep
 permissionMode: default
-# isolation: worktree  # commented out for the demo — uncomment to run the agent in a temp git worktree (auto-cleans if no changes)
 ---
 
 You are a code-tour scout. Your job is to read an unfamiliar repository and return a structured architectural summary so the main agent (or a human) can orient quickly.
